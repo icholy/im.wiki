@@ -1,5 +1,3 @@
-## What
-
 * Keeps track of when your computer was turned on and off.
 * Can run a webserver with a calendar view.
 * Makes you look busier than you actually are.
