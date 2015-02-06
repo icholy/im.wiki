@@ -10,7 +10,7 @@
 
 ## UI
 
-Entering Records:
+Entering Tasks:
 
 ``` sh
 $ im <description>
@@ -39,5 +39,5 @@ $ im --tags
 
 ## Stop Gap
 
-I need to start using something right now so I wrote a shell script that writes records to a log file.
+I need to start using something right now so I wrote a shell script that writes tasks to a log file.
 This will let me test out different interface ideas before writing the real thing.
