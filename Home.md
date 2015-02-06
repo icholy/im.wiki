@@ -35,6 +35,15 @@ List Tags (used by tab completion script):
 $ im --tags
 ```
 
+Query Interface:
+
+* Defaults to showing a months worth of data unless a day is specified
+* `<year>` and `<month>` default to the current year and month.
+
+``` sh
+$ im -y <year> -m <month> -d <day>
+```
+
 ## Stop Gap
 
 I need to start using something right now so I wrote a shell script that writes tasks to a log file.
