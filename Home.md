@@ -37,6 +37,7 @@ $ im --tags
 
 Query Interface:
 
+* When invoked with no arguments, `im` displays some history.
 * Defaults to showing a months worth of data unless a day is specified
 * `<year>` and `<month>` default to the current year and month.
 
