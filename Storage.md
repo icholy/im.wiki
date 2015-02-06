@@ -8,7 +8,7 @@
 im/
   tags
   lock
-  records/
+  tasks/
     <year>/
       <month>/
         <workday>
