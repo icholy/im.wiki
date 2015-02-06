@@ -1,4 +1,8 @@
-A simple file structure.
+
+* A single entry is called a `Task`.
+* A startup and shutdown cycle is called a `Shift`.
+* A cron job periodically calls `im --ping` to update the `Shift`.
+* Storage will be implemented using flat files.
 
 ```
 im/
