@@ -11,7 +11,7 @@ im/
   tasks/
     <year>/
       <month>/
-        <Day>.json
+        <day>.json
 ```
 
 * `tags` file will be a text file with each tag on its own line.
